@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+.output/
+.nuxt/
+.next/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Prisma
+apps/api/prisma/migrations/
+
+# OS
+.DS_Store

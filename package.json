@@ -1,0 +1,19 @@
+{
+  "name": "dev-collab",
+  "private": true,
+  "scripts": {
+    "dev:api": "pnpm --filter @devcollab/api start:dev",
+    "dev:web": "pnpm --filter @devcollab/web dev",
+    "dev": "concurrently \"pnpm dev:api\" \"pnpm dev:web\"",
+    "db:migrate": "pnpm --filter @devcollab/api prisma:migrate",
+    "db:studio": "pnpm --filter @devcollab/api prisma:studio"
+  },
+  "engines": {
+    "pnpm": ">=8.0.0",
+    "node": ">=20.0.0"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  }
+}
